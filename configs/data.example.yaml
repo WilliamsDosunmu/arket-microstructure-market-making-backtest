@@ -1,0 +1,9 @@
+data:
+  source_name: REPLACE_WITH_SOURCE
+  venue: REPLACE_WITH_VENUE
+  instrument: REPLACE_WITH_INSTRUMENT
+  timezone: UTC
+  timestamp_unit: nanoseconds
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed
+  licence_notes: Document licence and redistribution restrictions.

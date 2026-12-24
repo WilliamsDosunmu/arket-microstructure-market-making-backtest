@@ -1,0 +1,17 @@
+backtest:
+  start: YYYY-MM-DD
+  end: YYYY-MM-DD
+  initial_cash: 100000.0
+  tick_size: 0.01
+  lot_size: 1
+  latency_us: 500
+  random_seed: 42
+  fill_model: queue_ahead_baseline
+  fee_model: maker_taker
+risk:
+  max_abs_inventory: 100
+  max_order_size: 10
+strategy:
+  name: baseline_market_maker
+  half_spread_ticks: 2
+  inventory_skew: 0.05
